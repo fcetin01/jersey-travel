@@ -1,4 +1,9 @@
 {
+ "redirects": [
+  { "source": "/", "destination": "https://www.gustovaturizm.com/?kaynak=jersey", "statusCode": 301 },
+  { "source": "/index", "destination": "https://www.gustovaturizm.com/?kaynak=jersey", "statusCode": 301 },
+  { "source": "/index.html", "destination": "https://www.gustovaturizm.com/?kaynak=jersey", "statusCode": 301 }
+ ],
  "headers": [
   {
    "source": "/img/(.*)",
